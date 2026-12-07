@@ -63,26 +63,40 @@ We get, CF = (1.59*103*10-7) / 15.9*103
  
 **INTEGRATOR:**
   **CIRCUIT DIAGRAM**
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/4b1348b0-b74f-4fd1-9a14-2a9ede405c88" />
 
 
   **MODEL GRAPH:**
 
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/3f211982-1752-4002-97c9-c5673e9a566d" />
 
   **TABULATION:**
  
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/a2fd8b7a-3488-4c59-aaa8-0c98c5b0e439" />
 
 **MODEL CALCULATION:**
+<img width="1599" height="899" alt="WhatsApp Image 2026-12-07 at 2 14 33 PM" src="https://github.com/user-attachments/assets/6c2ae87b-9e6a-4b2b-a86e-706c15500259" />
+
+## Graph##
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-07 at 2 05 20 PM" src="https://github.com/user-attachments/assets/2b363c6a-bb86-49a9-9250-ee868a696622" />
 
 **DIFFERENTIATOR:**
+
   **CIRCUIT DIAGRAM**
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-07 at 2 05 39 PM" src="https://github.com/user-attachments/assets/2b4a610c-af91-4417-99a7-d678388f24a2" />
+
 
 
   **MODEL GRAPH:**
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-07 at 2 06 11 PM" src="https://github.com/user-attachments/assets/a5f3e549-82aa-4927-addb-bf5c3d76e15a" />
 
 
   **TABULATION:**
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/a9e4343b-52df-44fe-8c9f-012988ca96a5" />
 
- 
+## Graph## 
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/c7f468d3-ace4-4c2f-b1ab-3f87c7a4cff9" />
+
 
 **LT-SPICE Tool:PROCEDURE:**
 •	Double click on LT-Spice icon.
